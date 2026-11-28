@@ -94,17 +94,17 @@
                             <fieldset>
                                 <legend> Choisissez votre formule : </legend>
                                 <label for="basique"> <input type="radio" id="basique"/> 
-                                                      <span class="abonnement-icon">🥉</span> 
+                                                      <span class="icon">🥉</span> 
                                                       Basique - 4 séances/mois (2000 DA/mois) 
                                 </label> </br></br>
 
                                 <label for="premium"> <input type="radio" id="premium"/>
-                                                      <span class="abonnement-icon">🥈</span> 
+                                                      <span class="icon">🥈</span> 
                                                       Premium - 10 séances/mois (4500 DA/mois) 
                                 </label> </br></br>
   
                                 <label for="illimite"> <input type="radio" id="illimite"/>
-                                                      <span class="abonnement-icon">🥇</span> 
+                                                      <span class="icon">🥇</span> 
                                                       Illimité - Séances illimitées (7000 DA/mois) 
                                 </label> </br></br>
                             </fieldset>
@@ -142,6 +142,77 @@
                     <h2>
                         <span class="prefcinema-icon">🎥</span> Vos préférences cinématographiques
                     </h2>
+
+                    <div class="form-grid">
+
+                        <div class="fieldset">
+                            <fieldset>
+                                <legend> Genre de films préférés : </legend>
+                                <label for="basique"> <input type="checkbox" id="basique"/> 
+                                                      <span class="icon">💥</span> 
+                                                      Action / Aventure  
+                                </label> </br></br>
+
+                                <label for="premium"> <input type="checkbox" id="premium"/>
+                                                      <span class="icon">😄</span> 
+                                                      Comédie 
+                                </label> </br></br>
+  
+                                <label for="illimite"> <input type="checkbox" id="illimite"/>
+                                                      <span class="icon">🎭</span> 
+                                                      Drame
+                                </label> </br></br>
+
+                                <label for="illimite"> <input type="checkbox" id="illimite"/>
+                                                      <span class="icon">👻</span> 
+                                                      Horreur / Thriller 
+                                </label> </br></br>
+
+                                <label for="illimite"> <input type="checkbox" id="illimite"/>
+                                                      <span class="icon">🚀</span> 
+                                                      Science-fiction 
+                                </label> </br></br>
+
+                                <label for="illimite"> <input type="checkbox" id="illimite"/>
+                                                      <span class="icon">💕</span> 
+                                                      Romance
+                                </label> </br></br>
+
+                                <label for="illimite"> <input type="checkbox" id="illimite"/>
+                                                      <span class="icon">📹</span> 
+                                                      Documentaire 
+                                </label> </br></br>
+                            </fieldset>
+                        </div>
+
+                        <div class="champ-full">
+                           <!-- Adding label Slide de reference : 82 - Chapitre 5 -->
+                           <label for="url"> Langues de films (maintenir Ctrl/Cmd pour sélection multiple) :</label>
+                           <!-- Adding choice Slide de reference : 84 - Chapitre 5 -->
+                           <select name="language[]" multiple> 
+                            <option value=""> <bdi> العربية </bdi> (Arabe) </option>
+                            <option value=""> Français </option>
+                            <option value=""> English </option>
+                            <option value=""> Español </option>
+                            <option value=""> Autre </option>
+                           </select> 
+                        </div>
+
+                        <div class="champ-full">
+                           <!-- Adding Saisie Slide de reference : 82 - Chapitre 5 -->
+                           <label for="search"> Réalisateur préferé (recherche) :</label>
+                           <!-- Adding Fieldset Slide de reference : 86 - Chapitre 5 -->
+                           <input type="text" placeholder="Ex: Hitchcock, Kubrick, Tarantino..." /> 
+                        </div>
+
+                        <div class="champ-full">
+                           <!-- Adding Saisie Slide de reference : 82 - Chapitre 5 -->
+                           <label for="url"> Site ou blog cinéma que vous suivez :</label>
+                           <!-- Adding Fieldset Slide de reference : 86 - Chapitre 5 -->
+                           <input type="text" placeholder="https://exemple.com" /> 
+                        </div>
+
+                    </div>
                 </div>
 
                 <!-- 4th form section -->

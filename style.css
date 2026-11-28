@@ -168,10 +168,35 @@ body{
     padding: 10px 15px;    
 }
 
+/* Space between chackbox/radio and icon */
+.fieldset .icon {
+    margin-right: 8px;
+}
+
 /* Radio Button Style */
 .fieldset input[type="radio"] {
     margin-right: 8px;
     accent-color: #FF2A4A; /* To change the color of the active circle */
+}
+
+/* Checkbox Button Style */
+.fieldset input[type="checkbox"] {
+    margin-right: 8px;
+    accent-color: #FF2A4A; /* To change the color of the active square */
+}
+
+/* Multiple langauge choices style */
+.champ-full select{
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 120px;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 14px;
+    background-color: white;
+    margin-right: 0px;
+    margin-left: 10px;
 }
 
 /* Submit Button Style */
