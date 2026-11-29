@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>     
+        <meta charset="UTF-8">
+        <title>CinéPass</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+
+    <body>
+        <div class="container">
+
+            <!-- Red Header -->
+             <header class="header">
+                <h1> <span class="cinepass-icon">🎬</span> CinéPass </h1>
+                <p>Inscription au Club de Cinéma - Saison 2025 </p>
+
+                <span class="cinema-icon">🎬</span> 
+             </header>
+
+             <form class="form">
+
+                <!-- Warning Message -->
+                <div class="warning">
+                    <p>
+                        <span class="lamp-icon">💡</span>  Rejoignez notre club et profitez de tarifs réduits, d'avant-premières 
+                        exclusives et de rencontres avec des réalisateurs !  
+                    </p>
+                </div>
+
+                <!-- 1st form section -->
+                <div class="form-section">
+                    <h2>
+                        <span class="user-icon">👤</span>  Informations personnelles 
+                    </h2>
+
+                    <div class="form-grid">
+
+                        <div class="champ">
+                           <!-- Adding Saisie Slide de reference : 82 - Chapitre 5 -->
+                           <label for="Prenom"> Prénom :</label>
+                           <!-- Adding Fieldset Slide de reference : 86 - Chapitre 5 -->
+                           <input type="text" placeholder="Ex: Ahmed"/>
+                        </div>
+
+                        <div class="champ">
+                           <!-- Adding Saisie Slide de reference : 82 - Chapitre 5 -->
+                           <label for="Nom"> Nom :</label> 
+                           <!-- Adding Fieldset Slide de reference : 86 - Chapitre 5 -->
+                           <input type="text" placeholder="Ex: Bensalem"/> 
+                        </div>
+
+                        <div class="champ-full">
+                           <!-- Adding Saisie Slide de reference : 82 - Chapitre 5 -->
+                           <label for="email"> Adresse email:</label>
+                           <!-- Adding Fieldset Slide de reference : 86 - Chapitre 5 -->
+                           <input type="email" placeholder="votre.email@exemple.com"/> 
+                        </div>
+
+                        <div class="champ-full">
+                           <!-- Adding Saisie Slide de reference : 82 - Chapitre 5 -->
+                           <label for="password"> Mot de passe (compte en ligne):</label>
+                           <!-- Adding Fieldset Slide de reference : 86 - Chapitre 5 -->
+                           <input type="password" placeholder="Minimum 8 caractères" minlength="8"/> 
+                        </div>
+
+                        <div class="champ">
+                           <!-- Adding Saisie Slide de reference : 82 - Chapitre 5 -->
+                           <label for="telephone"> Téléphone: </label>
+                           <!-- Adding Fieldset Slide de reference : 86 - Chapitre 5 -->
+                           <input type="telephone" placeholder="0555123456" maxlength="10"/> 
+                        </div>
+
+                        <div class="champ">
+                           <!-- Adding Saisie Slide de reference : 82 - Chapitre 5 -->
+                           <label for="date"> Date de naissance: </label>
+                           <!-- Adding Fieldset Slide de reference : 86 - Chapitre 5 -->
+                           <input type="date" id="date" name="myDate" min="2026-11-16" max="2030-12-31"/> 
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- 2nd form section -->
+                <div class="form-section">
+                    <h2>
+                        <span class="abonnement-icon">🎫</span> Formule d'abonnement 
+                    </h2>
+
+                    <div class="form-grid">
+
+                        <div class="fieldset">
+                            <fieldset>
+                                <legend> Choisissez votre formule : </legend>
+                                <label for="basique"> <input type="radio" id="basique"/> 
+                                                      <span class="icon">🥉</span> 
+                                                      Basique - 4 séances/mois (2000 DA/mois) 
+                                </label> </br></br>
+
+                                <label for="premium"> <input type="radio" id="premium"/>
+                                                      <span class="icon">🥈</span> 
+                                                      Premium - 10 séances/mois (4500 DA/mois) 
+                                </label> </br></br>
+  
+                                <label for="illimite"> <input type="radio" id="illimite"/>
+                                                      <span class="icon">🥇</span> 
+                                                      Illimité - Séances illimitées (7000 DA/mois) 
+                                </label> </br></br>
+                            </fieldset>
+                        </div>
+
+                        <div class="champ">
+                           <!-- Adding Saisie Slide de reference : 82 - Chapitre 5 -->
+                           <label for="date"> Date de début souhaité : </label>
+                           <!-- Adding Fieldset Slide de reference : 86 - Chapitre 5 -->
+                           <input type="date" id="date" name="myDate" placeholder="--------- ----"/> 
+                        </div>
+
+                        <div class="champ">
+                           <!-- Adding Saisie Slide de reference : 82 - Chapitre 5 -->
+                           <label for="duree"> Durée d'engagement :</label> 
+                           <!-- Adding Fieldset Slide de reference : 86 - Chapitre 5 -->
+                           <input list="navigateurs" placeholder="-- Sélectionner --"/>
+                              <datalist id="navigateurs">
+                                <option value="option 1"/>
+                                <option value="option 1" />
+                              </datalist>
+                        </div> 
+                        
+                        <div class="champ-full">
+                           <!-- Adding Saisie Slide de reference : 82 - Chapitre 5 -->
+                           <label for="nbaccomp"> Nombre d'accompagnants habituels :</label>
+                           <!-- Adding Fieldset Slide de reference : 86 - Chapitre 5 -->
+                           <input type="number" placeholder="0" min="0" max="10"/> 
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3rd form section -->
+                <div class="form-section">
+                    <h2>
+                        <span class="prefcinema-icon">🎥</span> Vos préférences cinématographiques
+                    </h2>
+
+                    <div class="form-grid">
+
+                        <div class="fieldset">
+                            <fieldset>
+                                <legend> Genre de films préférés : </legend>
+                                <label for="basique"> <input type="checkbox" id="basique"/> 
+                                                      <span class="icon">💥</span> 
+                                                      Action / Aventure  
+                                </label> </br></br>
+
+                                <label for="premium"> <input type="checkbox" id="premium"/>
+                                                      <span class="icon">😄</span> 
+                                                      Comédie 
+                                </label> </br></br>
+  
+                                <label for="illimite"> <input type="checkbox" id="illimite"/>
+                                                      <span class="icon">🎭</span> 
+                                                      Drame
+                                </label> </br></br>
+
+                                <label for="illimite"> <input type="checkbox" id="illimite"/>
+                                                      <span class="icon">👻</span> 
+                                                      Horreur / Thriller 
+                                </label> </br></br>
+
+                                <label for="illimite"> <input type="checkbox" id="illimite"/>
+                                                      <span class="icon">🚀</span> 
+                                                      Science-fiction 
+                                </label> </br></br>
+
+                                <label for="illimite"> <input type="checkbox" id="illimite"/>
+                                                      <span class="icon">💕</span> 
+                                                      Romance
+                                </label> </br></br>
+
+                                <label for="illimite"> <input type="checkbox" id="illimite"/>
+                                                      <span class="icon">📹</span> 
+                                                      Documentaire 
+                                </label> </br></br>
+                            </fieldset>
+                        </div>
+
+                        <div class="champ-full">
+                           <!-- Adding label Slide de reference : 82 - Chapitre 5 -->
+                           <label for="url"> Langues de films (maintenir Ctrl/Cmd pour sélection multiple) :</label>
+                           <!-- Adding choice Slide de reference : 84 - Chapitre 5 -->
+                           <select name="language[]" multiple> 
+                            <option value=""> <bdi> العربية </bdi> (Arabe) </option>
+                            <option value=""> Français </option>
+                            <option value=""> English </option>
+                            <option value=""> Español </option>
+                            <option value=""> Autre </option>
+                           </select> 
+                        </div>
+
+                        <div class="champ-full">
+                           <!-- Adding Saisie Slide de reference : 82 - Chapitre 5 -->
+                           <label for="search"> Réalisateur préferé (recherche) :</label>
+                           <!-- Adding Fieldset Slide de reference : 86 - Chapitre 5 -->
+                           <input type="text" placeholder="Ex: Hitchcock, Kubrick, Tarantino..." /> 
+                        </div>
+
+                        <div class="champ-full">
+                           <!-- Adding Saisie Slide de reference : 82 - Chapitre 5 -->
+                           <label for="url"> Site ou blog cinéma que vous suivez :</label>
+                           <!-- Adding Fieldset Slide de reference : 86 - Chapitre 5 -->
+                           <input type="text" placeholder="https://exemple.com" /> 
+                        </div>
+
+                    </div>
+                </div>
+               <!-- 4th form section -->
+             <div class="form-section">
+             <h2>
+                 <span class="dispo-icon">📅</span>
+                     Disponibilité et préférence
+             </h2>
+             <div class="form-grid">
+              <!-- Semaine préférée -->
+                <!-- chapitre 5 slide de reference 82 (principe de saisie) -->
+             <div class="champ">
+            <label for="semaine">Semaine préférée :</label>
+            <input type="week" id="semaine" name="semaine">
+        </div>
+        <!-- Horaire préféré -->
+        <div class="champ">
+            <label for="horaire">Horaire préféré :</label>
+            <input type="time" id="horaire" name="horaire">
+        </div>
+        <!-- Première séance souhaitée -->
+        <div class="champ-full">
+            <label for="premiere-seance">Première séance souhaitée :</label>
+            <input type="datetime-local" id="premiere-seance" name="premiere-seance">
+        </div>
+        <!-- Fréquence actuelle -->
+        <div class="champ-full">
+            <label for="frequence">
+                À quelle fréquence allez-vous au cinéma actuellement ?
+            </label>
+
+            <div class="frequency-control">
+                <input type="range" id="frequence" name="frequence"
+                       min="0" max="10" value="4">
+
+                <span class="frequency-value">4</span>
+                <span>fois/mois</span>
+            </div>
+        </div>
+        <!-- Couleur de la carte -->
+        <div class="champ">
+            <label for="couleur">Couleur de votre carte de membre :</label>
+            <input type="color" id="couleur" name="couleur" value="#e9454d">
+        </div>
+
+    </div>
+
+</div>
+              
+
+<!-- 5th form section -->
+
+<div class="form-section">
+
+    <h2>
+        <span class="doc-icon">📎</span>
+        Documents et informations complémentaires
+    </h2>
+
+    <div class="form-grid">
+
+        <!-- Identity photo -->
+        <!-- chapitre 5 slide - Fichier -->
+        <div class="champ-full">
+            <label for="photo">Photo d'identité (pour la carte) :</label>
+            <input type="file" id="photo" name="photo" accept="image/*">
+        </div>
+
+        <!-- Student certificate -->
+        <!-- chapitre 5  slide  85 - Fichier -->
+        <div class="champ-full">
+            <label for="justificatif">
+                Justificatif étudiant (optionnel, -20% sur l'abonnement) :
+            </label>
+            <input type="file" id="justificatif" name="justificatif"
+                   accept=".pdf,.jpg,.jpeg,.png">
+        </div>
+
+        <!-- Cinema passion -->
+        <!-- chapitre 5 slide  82 - Grande surface de saisie -->
+        <div class="champ-full">
+            <label for="passion">
+                Parlez-nous de votre passion pour le cinéma :
+            </label>
+            <textarea id="passion" name="passion"
+                placeholder="Quel est votre film préféré ? Pourquoi aimez-vous le cinéma ? Des suggestions pour le club ?"></textarea>
+        </div>
+
+        <!-- Sponsorship information -->
+        <div class="champ-full">
+            <p class="parrainage">
+                Code de parrainage appliqué automatiquement
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+
+
+    </body>
+
+</html>
+

@@ -1,0 +1,284 @@
+/* General page style */ 
+body{
+    font-family: Arial, sans-serif;
+    background-color: #0C143E;
+}
+
+/* The content of the page (header + form) */
+.container{
+    background-color: white;
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+    margin-bottom: 20px;
+    border-top-left-radius: 25px; 
+    border-top-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+}
+
+/* Header Style */
+.header{
+    position: relative;
+    overflow: hidden ; /* Cut off the part of the icon that sticks out of the header */
+    background-color: #FF0033DD;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-top-left-radius: 25px; 
+    border-top-right-radius: 25px;
+}
+
+/* Cinema icon in the header */
+.cinema-icon {
+    position: absolute; /* Used to display the icon */
+    right: -35px; /* Moving the icon to the rignt */
+    top: -55px; /* Moving the icon to the top */
+    font-size: 210px;
+    color: rgba(120, 0, 30, 0.25);
+}
+
+/* Warning Message Style */
+.warning{
+    background-color: #f7ecca;
+    color: #7E6C04;
+    padding: 5px;
+    margin: 40px 40px 0px 40px;
+    border-radius: 10px;
+    border-left: 4px solid orange;
+}
+
+.warning p{
+    margin-left: 10px;
+}
+
+/* General Form position in the page body */
+.form{
+    padding: 15px;
+}
+
+/* Personal Informations Style */
+.form-section{
+    background-color: #F2EDED;
+    color: rgb(46, 44, 44);
+    padding: 10px;
+    margin: 20px 40px 10px 40px;
+    border-radius: 10px;
+    border-left: 4px solid #FF2A4A;
+}
+
+/* Text (Informations Personnelles) Style */
+.form-section h2{
+    color: black;
+    margin-left: 20px;
+}
+
+/* Organization of fields */
+.form-grid{
+    display: grid; /* The elements are organized in a grid */
+    grid-template-columns: 1fr 1fr; /* Two columns of the same width */
+    gap: 15px 0px;
+    margin-bottom: 30px;
+}
+
+/* For the fields that take up half of the page */
+.champ{
+    display: flex;
+    flex-direction: column;
+    margin-left: 10px;
+    margin-right: 20px;
+}
+
+/* For the fields that take up the whole page */
+.champ-full {
+    grid-column: 1 / -1; 
+    margin-left: 10px;
+    margin-right: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Label Style */
+.champ label, .champ-full label {
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #444;
+    margin-left: 10px;
+    margin-right: 20px;
+}
+
+/* Input Style */
+.champ input, .champ-full input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 7px;
+    font-size: 14px;
+    margin-left: 10px;
+    margin-right: 20px;
+}
+
+.fieldset { 
+    grid-column: 1 / -1;
+    width: 100%;
+}
+
+/* Fieldset border */
+.fieldset fieldset {
+    box-sizing: border-box;
+    width: 96.5%;
+    border: 2px solid  #ddd;
+    border-radius: 20px;
+    margin-left: 20px;
+    padding-top: 20px;  
+}
+
+/* Fieldset Title */
+.fieldset legend {
+    font-weight: bold;
+    color: #FF2A4A ;
+    margin-left: 20px;
+}
+
+/* Label Texte Style ( the white rectangles of the options) */
+.fieldset label {
+    display: flex;
+    align-items: center ;
+    background-color: white;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    padding: 10px 15px;
+    margin-bottom: -20px;
+}
+
+/* White Input Zone */
+.fieldset input {
+    display: flex;
+    align-items: center ;
+    background-color: white;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    margin: 5px 0px 0px 0px;
+    padding: 10px 15px;    
+}
+
+/* Space between chackbox/radio and icon */
+.fieldset .icon {
+    margin-right: 8px;
+}
+
+/* Radio Button Style */
+.fieldset input[type="radio"] {
+    margin-right: 8px;
+    accent-color: #FF2A4A; /* To change the color of the active circle */
+}
+
+/* Checkbox Button Style */
+.fieldset input[type="checkbox"] {
+    margin-right: 8px;
+    accent-color: #FF2A4A; /* To change the color of the active square */
+}
+
+/* Multiple langauge choices style */
+.champ-full select{
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 120px;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 14px;
+    background-color: white;
+    margin-right: 0px;
+    margin-left: 10px;
+}
+
+/* Submit Button Style */
+.button button{
+    background-color: #FF2A4A;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 22px;
+    text-align: center;
+    padding: 25px 65px;
+    margin: 30px 0;
+}
+
+/* Center Button */
+.button{
+    text-align: center;
+} 
+
+/* Frequency Slider */
+.frequency-control {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: 10px;
+    margin-right: 20px;
+}
+
+/* Slider Style */
+.frequency-control input[type="range"] {
+    flex: 1;
+    accent-color: #FF2A4A;
+    cursor: pointer;
+}
+
+/* Frequency Number */
+.frequency-value {
+    background-color: #FF2A4A;
+    color: white;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 20px;
+}
+
+/* Color Picker Style */
+.champ input[type="color"] {
+    width: 65px;
+    height: 45px;
+    padding: 3px;
+    border: 2px solid #ddd;
+    border-radius: 7px;
+    cursor: pointer;
+}
+/* File inputs */
+.champ-full input[type="file"] {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    border: 2px dashed #ddd;
+    border-radius: 7px;
+    background-color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Textarea */
+.champ-full textarea {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 120px;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    resize: vertical;
+}
+
+/* Sponsorship message */
+.parrainage {
+    margin-left: 10px;
+    color: #777;
+    font-size: 13px;
+}
